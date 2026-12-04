@@ -78,7 +78,6 @@
           <li id="village-morning" data-scene="morning">
             <h3>Morning in the garden</h3>
             <p>Herbs from the garden go into the shared kitchen. Some people tend the beds or check the water tank while others work remotely or nearby. We’d start by growing for our own table and could later sell extra herbs, seedlings or seasonal produce.</p>
-            <div class="village-find" data-village-controls hidden><button type="button" class="village-action" data-collect="bob">Pick up the record</button></div>
           </li>
           <li id="village-afternoon" data-scene="afternoon">
             <h3>Afternoon in the workshop</h3>
@@ -91,7 +90,6 @@
                 <button type="button" class="village-action" data-answer="2" aria-pressed="false">Add oil to the brake</button>
               </div>
               <p data-answer-status role="status"></p>
-              <div data-challenge-reward hidden><button type="button" class="village-action" data-collect="barrington">Pick up the record</button></div>
               <span hidden data-answer-copy="0">Exactly. With the bicycle stationary, see where the pad meets the rim or rotor before adjusting anything.</span>
               <span hidden data-answer-copy="1">The saddle won’t help you find where the brake is rubbing.</span>
               <span hidden data-answer-copy="2">Keep oil away from brake pads, rims and rotors.</span>
@@ -100,74 +98,8 @@
           <li id="village-evening" data-scene="evening">
             <h3>Evening around the table</h3>
             <p>Whoever feels like joining brings something to cook or play. A shared meal, conversation and a little reggae are part of the picture, with quiet places people can call their own.</p>
-            <div class="village-find" data-village-controls hidden><button type="button" class="village-action" data-collect="mouse">Pick up the record</button></div>
           </li>
         </ul>
-        <button class="village-sun" type="button" aria-label="Show or hide the record crate" aria-controls="record-crate" aria-expanded="false" data-record-sun hidden>
-          <span aria-hidden="true">☀&#xfe0e;</span>
-        </button>
-        <section class="record-crate" id="record-crate" aria-labelledby="record-title" hidden data-count="{n} of {total} records found" data-found="Record collected" data-reward="Pick up the record" data-bonus="Bonus record found" data-empty="Unfound record">
-          <h3 id="record-title">Record crate</h3>
-          <p>Explore the village and look through the crate to collect five records. Your finds stay in this browser.</p>
-          <div class="village-choices record-sleeves"><button type="button" class="village-action" data-collect="nancy">Look in the first sleeve</button> <button type="button" class="village-action" data-collect="spear">Look in the second sleeve</button></div>
-          <p class="record-progress" data-record-count role="status"></p>
-          <ul class="record-grid" aria-label="Record crate">
-            <li class="record" data-record="bob">
-              <span class="record-disc record-disc-0" aria-hidden="true"></span>
-              <span data-record-empty>Unfound record</span>
-              <div data-record-details hidden>
-                <h4>Bob Marley &amp; The Wailers</h4>
-                <p>One Love / People Get Ready</p>
-                <a class="record-link" href="https://www.bobmarley.com/videos/">Discover the artist</a>
-              </div>
-            </li>
-            <li class="record" data-record="barrington">
-              <span class="record-disc record-disc-1" aria-hidden="true"></span>
-              <span data-record-empty>Unfound record</span>
-              <div data-record-details hidden>
-                <h4>Barrington Levy</h4>
-                <p>Here I Come</p>
-                <a class="record-link" href="https://www.barringtonlevy.com/">Discover the artist</a>
-              </div>
-            </li>
-            <li class="record" data-record="mouse">
-              <span class="record-disc record-disc-2" aria-hidden="true"></span>
-              <span data-record-empty>Unfound record</span>
-              <div data-record-details hidden>
-                <h4>Eek-A-Mouse</h4>
-                <p>Wa-Do-Dem</p>
-                <a class="record-link" href="https://vprecordsofficial.bandcamp.com/track/wa-do-dem">Listen</a>
-              </div>
-            </li>
-            <li class="record" data-record="nancy">
-              <span class="record-disc record-disc-3" aria-hidden="true"></span>
-              <span data-record-empty>Unfound record</span>
-              <div data-record-details hidden>
-                <h4>Sister Nancy</h4>
-                <p>Bam Bam</p>
-                <a class="record-link" href="https://www.youtube.com/watch?v=a9OopCd1gpE">Listen</a>
-              </div>
-            </li>
-            <li class="record" data-record="spear">
-              <span class="record-disc record-disc-4" aria-hidden="true"></span>
-              <span data-record-empty>Unfound record</span>
-              <div data-record-details hidden>
-                <h4>Burning Spear</h4>
-                <p>Marcus Garvey</p>
-                <a class="record-link" href="https://www.burningspearwebsite.com/bio">Discover the artist</a>
-              </div>
-            </li>
-            <li class="record" data-record="perry" data-bonus-record hidden>
-              <span class="record-disc record-disc-5" aria-hidden="true"></span>
-              <span data-record-empty>Unfound record</span>
-              <div data-record-details hidden>
-                <h4>Lee “Scratch” Perry</h4>
-                <p>Black Ark</p>
-                <a class="record-link" href="https://www.vprecords.com/artist/lee-scratch-perry/">Discover the artist</a>
-              </div>
-            </li>
-          </ul>
-        </section>
         <div class="village-workshops">
           <h3>Learning with neighbours</h3>
           <p>We hope to develop hands-on workshops with local growers and makers and pay them fairly for their work. One idea is to offer free places to people from the surrounding area and charge a fee to visiting guests. A repair afternoon could be a first step. We’d like to continue our own permaculture training and explore certified courses with experienced educators later.</p>
@@ -304,6 +236,6 @@
       <a class="text-link footer-top" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="img/symbols.svg#up"/></svg></a>
     </div>
   </footer>
-  <script src="village.js?v=sun" defer></script>
+  <script src="village.js?v=day" defer></script>
 </body>
 </html>

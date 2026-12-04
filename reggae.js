@@ -33,11 +33,6 @@ if (typeof door.showModal === "function") {
   door.querySelector("form").addEventListener("submit", (event) => {
     event.preventDefault();
     if (password.value.trim() === "rastandem") {
-      try {
-        window.localStorage.setItem("epo-record-bonus-v1", "1");
-      } catch {
-        // The Reggae article still opens when storage is unavailable.
-      }
       window.location.assign("https://de.wikipedia.org/wiki/Reggae");
       return;
     }
