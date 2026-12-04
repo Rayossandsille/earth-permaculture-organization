@@ -646,3 +646,52 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
   max-width: 70ch;
   margin-top: clamp(24px, 4vw, 42px);
 }
+
+.village-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.village-choices[hidden], .record-crate[hidden], .village-day [hidden],
+.village .village-day > [hidden], .record-crate [hidden] { display: none; }
+.village-time { margin-top: 24px; }
+.village-action {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #aeb8a5;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.3;
+}
+.village-action:enabled { cursor: pointer; }
+.village-action[aria-pressed="true"], .village-action:enabled:hover {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--paper);
+}
+.village-action[aria-disabled="true"] { border-style: dashed; }
+.village-day[data-interactive] { display: block; margin-top: 12px; }
+.village-day[data-interactive] li { min-height: 13rem; }
+.village-day[data-interactive] li > p { max-width: 68ch; }
+.village-find, .village-challenge { margin-top: 16px; }
+.village-challenge h4, .record h4 { margin: 0 0 8px; line-height: 1.2; }
+.village-challenge [data-answer-status]:empty { display: none; }
+.village-challenge [data-challenge-reward] { margin-top: 8px; }
+.record-crate { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--rule); }
+.record-crate > p { margin-top: 8px; color: var(--muted); }
+.record-crate .record-progress { color: var(--ink); font-weight: 700; }
+.record-sleeves { margin-top: 12px; }
+.record-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: 12px; margin: 12px 0 0; padding: 0; list-style: none; }
+.record { min-width: 0; padding: 12px; border: 1px solid var(--rule); border-radius: 8px 22px 8px 8px; background: var(--paper); }
+.record h4 { margin-bottom: 4px; }
+.record-disc {
+  --record-label: #7faf7a;
+  display: block;
+  width: 3.25rem;
+  aspect-ratio: 1;
+  margin-bottom: 8px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--paper) 0 5%, var(--record-label) 7% 29%, transparent 31%), repeating-radial-gradient(circle, #354034 0 2px, #202a21 3px 4px);
+}
+.record:not(.is-collected) .record-disc { filter: grayscale(1); opacity: .46; }
+.record-disc-1, .record-disc-4 { --record-label: #d8b85a; }
+.record-disc-2, .record-disc-5 { --record-label: #c97a72; }
+.record-link { display: inline-block; margin-top: 6px; color: var(--forest); text-underline-offset: .15em; }
