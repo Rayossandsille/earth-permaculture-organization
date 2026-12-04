@@ -536,14 +536,20 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
   padding: clamp(20px, 5vw, 32px);
   border: 1px solid var(--rule);
   border-radius: 12px 32px 12px 12px;
-  background: var(--paper);
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to bottom, var(--paper), transparent 25%, transparent 72%, var(--paper)),
+    url("img/pino-tandem.jpg");
+  background-position: top center, center 2rem;
+  background-repeat: no-repeat;
+  background-size: 100% clamp(12rem, 55vw, 16rem), 100% auto;
   color: var(--ink);
 }
 .reggae-dialog::backdrop {
   background: rgb(36 49 38 / 55%);
 }
 .reggae-dialog h2 {
-  margin-bottom: 16px;
+  margin-bottom: clamp(7rem, 30vw, 10.25rem);
   font-size: 2rem;
 }
 .reggae-dialog label {
@@ -552,6 +558,8 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
 }
 .reggae-dialog input {
   width: 100%;
+  background: var(--paper);
+  color: var(--ink);
   padding: 8px 12px;
   border: 1px solid var(--forest);
   border-radius: 6px;
