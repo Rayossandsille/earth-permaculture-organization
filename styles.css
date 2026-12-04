@@ -572,6 +572,12 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
   cursor: pointer;
 }
 
+.reggae-password-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+}
 .reggae-hint-button:not([hidden]) {
   min-height: 36px;
   padding: 0 6px;
@@ -584,7 +590,6 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
   cursor: pointer;
 }
 .reggae-hint:not([hidden]) {
-  flex: 0 0 100%;
+  margin-top: 8px;
   color: var(--ink);
-  text-align: center;
 }

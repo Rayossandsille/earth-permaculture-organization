@@ -21,6 +21,10 @@ if (typeof door.showModal === "function") {
   door.addEventListener("close", () => {
     password.value = "";
     message.textContent = "";
+    if (hintButton && hint) {
+      hint.hidden = true;
+      hintButton.setAttribute("aria-expanded", "false");
+    }
     trigger.focus();
   });
   password.addEventListener("input", () => {
@@ -28,7 +32,7 @@ if (typeof door.showModal === "function") {
   });
   door.querySelector("form").addEventListener("submit", (event) => {
     event.preventDefault();
-    if (password.value.trim() === "rastatamdem") {
+    if (password.value.trim() === "rastandem") {
       window.location.assign("https://de.wikipedia.org/wiki/Reggae");
       return;
     }

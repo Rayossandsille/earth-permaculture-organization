@@ -12,7 +12,7 @@
   <meta property="og:description" content="Two young minds. One shared vision. Meet Silvan and Ray, the co-founders of Earth Permaculture Organization.">
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=reggae-hint">
+  <link rel="stylesheet" href="styles.css?v=reggae-door">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -103,7 +103,7 @@
         <svg class="brand-mark" aria-hidden="true"><use href="img/symbols.svg#brand"/></svg>
         <span class="brand-text"><strong>EPO</strong><span>Earth Permaculture<br>Organization</span></span>
       </a>
-      <p><button hidden class="reggae-trigger" id="reggae-trigger" type="button" aria-haspopup="dialog" aria-controls="reggae-door" aria-label="Open the hidden door"><span class="color-stripes" aria-hidden="true"></span></button><button hidden class="reggae-hint-button" type="button" id="reggae-hint-button" aria-expanded="false" aria-controls="reggae-hint">Hint</button> Earth Care <span aria-hidden="true">·</span> People Care <span aria-hidden="true">·</span> Fair Share <span hidden class="reggae-hint" id="reggae-hint">What was Ray and Silvan’s first fundraising idea? What did they want to buy with the money?</span></p>
+      <p><button hidden class="reggae-trigger" id="reggae-trigger" type="button" aria-haspopup="dialog" aria-controls="reggae-door" aria-label="Open the hidden door"><span class="color-stripes" aria-hidden="true"></span></button> Earth Care <span aria-hidden="true">·</span> People Care <span aria-hidden="true">·</span> Fair Share</p>
       <a class="text-link footer-top" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="img/symbols.svg#up"/></svg></a>
     </div>
   </footer>
@@ -111,7 +111,11 @@
     <form method="dialog">
       <h2 id="reggae-title">A hidden door</h2>
       <label for="reggae-password">Password</label>
-      <input id="reggae-password" type="password" autocomplete="off" required autofocus aria-describedby="reggae-message">
+      <div class="reggae-password-row">
+        <input id="reggae-password" type="password" autocomplete="off" required autofocus aria-describedby="reggae-message">
+        <button hidden class="reggae-hint-button" type="button" id="reggae-hint-button" aria-expanded="false" aria-controls="reggae-hint">Hint</button>
+      </div>
+      <p hidden class="reggae-hint" id="reggae-hint">What was Ray and Silvan’s first fundraising idea? What did they want to buy with the money?</p>
       <p id="reggae-message" role="status" data-wrong="That password doesn’t match."></p>
       <div class="reggae-actions">
         <button type="button" class="button" id="reggae-close">Close</button>
@@ -119,6 +123,6 @@
       </div>
     </form>
   </dialog>
-  <script src="reggae.js?v=hint" defer></script>
+  <script src="reggae.js?v=door" defer></script>
 </body>
 </html>
