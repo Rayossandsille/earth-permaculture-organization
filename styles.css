@@ -571,3 +571,20 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
 .reggae-actions button {
   cursor: pointer;
 }
+
+.reggae-hint-button:not([hidden]) {
+  min-height: 36px;
+  padding: 0 6px;
+  border: 0;
+  background: transparent;
+  color: var(--forest);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+  cursor: pointer;
+}
+.reggae-hint:not([hidden]) {
+  flex: 0 0 100%;
+  color: var(--ink);
+  text-align: center;
+}

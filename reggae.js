@@ -5,6 +5,17 @@ const message = document.querySelector("#reggae-message");
 
 if (typeof door.showModal === "function") {
   trigger.hidden = false;
+
+  const hintButton = document.querySelector("#reggae-hint-button");
+  const hint = document.querySelector("#reggae-hint");
+  if (hintButton && hint) {
+    hintButton.hidden = false;
+    hintButton.addEventListener("click", () => {
+      hint.hidden = !hint.hidden;
+      hintButton.setAttribute("aria-expanded", String(!hint.hidden));
+    });
+  }
+
   trigger.addEventListener("click", () => door.showModal());
   door.querySelector("#reggae-close").addEventListener("click", () => door.close());
   door.addEventListener("close", () => {
