@@ -601,3 +601,48 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
   margin-top: 8px;
   color: var(--ink);
 }
+
+.village {
+  padding-block: var(--section-space);
+  background: #ecf0e5;
+}
+.village h2 {
+  max-width: 20ch;
+}
+.village-intro {
+  max-width: 66ch;
+  margin-top: 16px;
+  color: var(--muted);
+}
+.village-day {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: clamp(14px, 2vw, 26px);
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.village-day li {
+  padding: clamp(18px, 2.4vw, 30px);
+  border: 1px solid var(--rule);
+  border-radius: 10px 32px 10px 10px;
+  background: var(--paper);
+}
+.village-day li:nth-child(2) {
+  background: #f2e5df;
+}
+.village-day li:nth-child(3) {
+  background: var(--sand);
+}
+.village h3 {
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+  line-height: 1.15;
+}
+.village-day p, .village-workshops p {
+  margin-top: 10px;
+  color: var(--muted);
+}
+.village-workshops {
+  max-width: 70ch;
+  margin-top: clamp(24px, 4vw, 42px);
+}
