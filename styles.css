@@ -669,6 +669,8 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
 .village-day[data-interactive] { display: block; margin-top: 12px; }
 .village-day[data-interactive] li { min-height: 13rem; }
 .village-day[data-interactive] li > p { max-width: 68ch; }
-.village-challenge { margin-top: 16px; }
-.village-challenge h4 { margin: 0 0 8px; line-height: 1.2; }
-.village-challenge [data-answer-status]:empty { display: none; }
+
+
+
+
+.partner-card p + p { margin-top: 8px; }
