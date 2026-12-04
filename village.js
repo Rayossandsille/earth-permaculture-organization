@@ -4,6 +4,7 @@
 
   const key = "epo-records-v1";
   const crate = section.querySelector("#record-crate");
+  const recordSun = section.querySelector("[data-record-sun]");
   const records = [...crate.querySelectorAll("[data-record]")];
   const buttons = [...section.querySelectorAll("[data-collect]")];
   const progress = crate.querySelector("[data-record-count]");
@@ -73,6 +74,13 @@
       }
       showRecords();
     });
+  }
+  if (recordSun) {
+    recordSun.addEventListener("click", () => {
+      crate.hidden = !crate.hidden;
+      recordSun.setAttribute("aria-expanded", String(!crate.hidden));
+    });
+    recordSun.hidden = false;
   }
   loadRecords();
   showRecords();

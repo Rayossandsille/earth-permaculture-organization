@@ -12,7 +12,7 @@
   <meta property="og:description" content="A work-in-progress project exploring regenerative living, community and self-sufficiency through Earth Care, People Care and Fair Share.">
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=village-play">
+  <link rel="stylesheet" href="styles.css?v=record-sun">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -103,7 +103,10 @@
             <div class="village-find" data-village-controls hidden><button type="button" class="village-action" data-collect="mouse">Pick up the record</button></div>
           </li>
         </ul>
-        <section class="record-crate" id="record-crate" aria-labelledby="record-title" data-village-controls hidden data-count="{n} of {total} records found" data-found="Record collected" data-reward="Pick up the record" data-bonus="Bonus record found" data-empty="Unfound record">
+        <button class="village-sun" type="button" aria-label="Show or hide the record crate" aria-controls="record-crate" aria-expanded="false" data-record-sun hidden>
+          <span aria-hidden="true">☀&#xfe0e;</span>
+        </button>
+        <section class="record-crate" id="record-crate" aria-labelledby="record-title" hidden data-count="{n} of {total} records found" data-found="Record collected" data-reward="Pick up the record" data-bonus="Bonus record found" data-empty="Unfound record">
           <h3 id="record-title">Record crate</h3>
           <p>Explore the village and look through the crate to collect five records. Your finds stay in this browser.</p>
           <div class="village-choices record-sleeves"><button type="button" class="village-action" data-collect="nancy">Look in the first sleeve</button> <button type="button" class="village-action" data-collect="spear">Look in the second sleeve</button></div>
@@ -301,6 +304,6 @@
       <a class="text-link footer-top" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="img/symbols.svg#up"/></svg></a>
     </div>
   </footer>
-  <script src="village.js" defer></script>
+  <script src="village.js?v=sun" defer></script>
 </body>
 </html>

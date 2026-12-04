@@ -695,3 +695,28 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
 .record-disc-1, .record-disc-4 { --record-label: #d8b85a; }
 .record-disc-2, .record-disc-5 { --record-label: #c97a72; }
 .record-link { display: inline-block; margin-top: 6px; color: var(--forest); text-underline-offset: .15em; }
+
+.village-sun:not([hidden]) {
+  display: grid;
+  place-items: center;
+}
+.village-sun {
+  margin-top: 16px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid #c7a746;
+  border-radius: 50%;
+  background: #f5eedc;
+  color: #775c12;
+  font: inherit;
+  font-size: 1.65rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.village-sun:hover, .village-sun[aria-expanded="true"] {
+  background: #efda96;
+}
+.village-sun + .record-crate {
+  margin-top: 16px;
+}
