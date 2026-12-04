@@ -517,3 +517,57 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
   border: 1px solid var(--rule);
   border-radius: 6px;
 }
+
+.reggae-trigger:not([hidden]) {
+  display: inline-grid;
+  place-items: center;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.reggae-trigger .color-stripes {
+  margin: 0;
+}
+.reggae-dialog {
+  width: min(28rem, calc(100% - 2rem));
+  padding: clamp(20px, 5vw, 32px);
+  border: 1px solid var(--rule);
+  border-radius: 12px 32px 12px 12px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.reggae-dialog::backdrop {
+  background: rgb(36 49 38 / 55%);
+}
+.reggae-dialog h2 {
+  margin-bottom: 16px;
+  font-size: 2rem;
+}
+.reggae-dialog label {
+  display: block;
+  margin-bottom: 4px;
+}
+.reggae-dialog input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--forest);
+  border-radius: 6px;
+  font: inherit;
+}
+.reggae-dialog [role="status"] {
+  min-height: 1.65em;
+  color: var(--ink);
+}
+.reggae-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+.reggae-actions button {
+  cursor: pointer;
+}

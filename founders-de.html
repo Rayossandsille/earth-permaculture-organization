@@ -96,9 +96,22 @@
         <svg class="brand-mark" aria-hidden="true"><use href="img/symbols.svg#brand"/></svg>
         <span class="brand-text"><strong>EPO</strong><span>Earth Permaculture<br>Organization</span></span>
       </a>
-      <p><span class="color-stripes" aria-hidden="true"></span> Earth Care <span aria-hidden="true">·</span> People Care <span aria-hidden="true">·</span> Fair Share</p>
+      <p><button hidden class="reggae-trigger" id="reggae-trigger" type="button" aria-haspopup="dialog" aria-controls="reggae-door" aria-label="Versteckten Eingang öffnen"><span class="color-stripes" aria-hidden="true"></span></button> Earth Care <span aria-hidden="true">·</span> People Care <span aria-hidden="true">·</span> Fair Share</p>
       <a class="text-link footer-top" href="#top">Nach oben <svg class="icon" aria-hidden="true"><use href="img/symbols.svg#up"/></svg></a>
     </div>
   </footer>
+  <dialog class="reggae-dialog" id="reggae-door" aria-labelledby="reggae-title">
+    <form method="dialog">
+      <h2 id="reggae-title">Ein versteckter Eingang</h2>
+      <label for="reggae-password">Passwort</label>
+      <input id="reggae-password" type="password" autocomplete="off" required autofocus aria-describedby="reggae-message">
+      <p id="reggae-message" role="status" data-wrong="Das Passwort stimmt nicht."></p>
+      <div class="reggae-actions">
+        <button type="button" class="button" id="reggae-close">Schließen</button>
+        <button type="submit" class="button">Öffnen</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="reggae.js" defer></script>
 </body>
 </html>
