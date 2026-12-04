@@ -468,3 +468,45 @@ figcaption span, .section-label span { width: 19px; height: 1px; background: var
 .founder-detail dd { margin:0; color:var(--muted); font-style:italic; }
 .founder-language { border:1px solid var(--rule); border-radius:5px; padding:4px 8px; }
 @media (max-width:739px) { .founders-bio-grid { grid-template-columns:1fr; } }
+
+
+.partners {
+  padding-bottom: var(--section-space);
+}
+.partners-intro {
+  margin-top: 16px;
+  color: var(--muted);
+}
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: clamp(14px, 2.5vw, 28px);
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.partner-card {
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid var(--rule);
+  border-radius: 10px 32px 10px 10px;
+  background: var(--sand);
+}
+.partner-card h3 {
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  line-height: 1.2;
+}
+.partner-link {
+  display: inline-block;
+  text-underline-offset: .17em;
+}
+.partner-link img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 80px;
+  margin-bottom: 14px;
+}
+.partner-card p {
+  margin-top: 12px;
+  color: var(--muted);
+}
